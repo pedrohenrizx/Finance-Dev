@@ -1,0 +1,15 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.bg-escuro {
+    background-color: #1a202c;
+    color: white;
+}
+
+.bg-claro {
+    background-color: white;
+    color: black;
+}

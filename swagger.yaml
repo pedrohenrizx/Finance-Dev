@@ -1,0 +1,43 @@
+openapi: 3.0.0
+info:
+  title: Dashboard de Finanças Pessoais API
+  version: 1.0.0
+paths:
+  /auth/cadastro:
+    post:
+      summary: Cadastrar um novo usuário
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                username:
+                  type: string
+                password:
+                  type: string
+      responses:
+        '201':
+          description: Usuário cadastrado com sucesso
+        '400':
+          description: Erro no cadastro
+  /auth/login:
+    post:
+      summary: Logar um usuário
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                username:
+                  type: string
+                password:
+                  type: string
+      responses:
+        '200':
+          description: Login realizado com sucesso
+        '401':
+          description: Credenciais inválidas

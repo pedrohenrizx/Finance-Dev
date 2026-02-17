@@ -1,0 +1,20 @@
+# Dashboard de Finanças Pessoais
+
+Este é um painel interativo onde usuários podem visualizar suas receitas, despesas e investimentos através de gráficos dinâmicos. O projeto utiliza HTML, Tailwind CSS, JavaScript, Node.js e SQLite.
+
+## Funcionalidades
+- Sistema de login e cadastro com perfil personalizado
+- Categorização automática de gastos
+- Metas financeiras com barras de progresso
+- Gráficos dinâmicos para visualização financeira
+- Alertas personalizados para limites de gastos
+- Exportação de relatórios visuais
+- Interface responsiva com tema claro/escuro
+- Totalmente gratuito e mobile first.
+
+## Melhorias Adicionais
+- Autenticação segura com hash de senhas
+- Interface de Usuário mais intuitiva
+- Testes unitários e de integração
+- Responsividade confirmada em vários dispositivos
+- Feedback do Usuário através de mensagens de notificação.
